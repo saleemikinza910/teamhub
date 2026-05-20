@@ -1,0 +1,6 @@
+{
+  "name": "TeamHub",
+  "description": "A high-end, 3D-animated analytics dashboard and user management portal designed as a flagship portfolio project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "TeamHub Operative System",
+  "short_name": "TeamHub",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#f97316",
+  "description": "Enterprise-grade operative management and strategic analytics platform.",
+  "icons": [
+    {
+      "src": "https://api.dicebear.com/7.x/avataaars/svg?seed=TeamHub",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "https://api.dicebear.com/7.x/avataaars/svg?seed=TeamHub",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
